@@ -1,0 +1,8 @@
+{
+  "name": "Garip Kasaba — Yalan Söyleyenin Kafası Büyür",
+  "description": "Bu kasabada küçük bir yalan bile söylersen kafan anında iki kat büyür. Three.js ile prosedürel 9:16 kısa video oynatıcı ve MP4 dışa aktarıcı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
