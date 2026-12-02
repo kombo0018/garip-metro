@@ -1,0 +1,147 @@
+---
+name: blok-dunya-threejs-video
+description: Roblox tarzı blok dünyada özgün karakterlerle absürt kurallı dikey Three.js videoları üretmek için kullanılır. Görevi; önce beş bölüm konusu önermek, seçimden sonra Türkçe seslendirme metnini yazmak ve yalnızca kullanıcının yüklediği final MP3 veya WAV ses kaydı geldikten sonra bu sese tam zamanlanmış tek dosyalı Three.js index.html videosunu üretmektir.
+---
+
+# Blok Dünya — Dikey Three.js Video Üretim Skill'i
+
+Bu dosya önceki sohbetlere veya referans videolara ihtiyaç duymadan tek başına çalışır. Tüm yaratıcı kararlar, özgün karakter kuralları, anlatım ritmi, görsel yönetmenlik ve teknik teslim şartları bu belgede tanımlıdır.
+
+---
+
+## 1. ZORUNLU ÜRETİM AKIŞI (GEÇERSİZ KILINAMAZ)
+
+Her yeni bölüm için süreç **üç ayrı aşamada** ve **ayrı kullanıcı mesajlarıyla** ilerler. Bir aşamanın tamamlanması sonraki aşamaya otomatik geçiş sağlamaz. Bu belgedeki kurallar, soyut şablonlar veya doğrulama kuralları kullanıcı seçimi, metin onayı ya da final ses kaydı sayılmaz. Sonraki hiçbir teknik bölüm bu sırayı esnetemez veya atlayamaz.
+
+### AŞAMA 1 — KONU ÖNER VE SEÇİMİ BEKLE
+- Skill yüklenip kullanıcı başlattığında (örneğin *"başla"* veya *"Bu skill ile başlayalım"* dediğinde), ilk yanıt **yalnızca** konsepte uygun **5 bölüm önerisi** ve seçim isteği içerir.
+- Her öneride şu üç öğe bulunur:
+  1. Kısa bölüm başlığı
+  2. İlk kadrajda ekranda ne görüleceği
+  3. Videoda açıklanacak kural, kriz veya ters köşe dönüşüm
+- Kullanıcı belirli bir tema veya alan verdiyse 5 öneriyi o alana göre daralt. Kullanıcı kendi fikir taslağıyla geldiyse onu seçeneklerden biri olarak ekle.
+- Hiçbir öneriyi kendiliğinden seçme. Yanıtı **"Bir numara seç veya kendi konunu yaz"** ifadesiyle bitir ve dur.
+- Bu aşamada seslendirme metni, sahne zaman çizelgesi, kod veya HTML önizleme **verme**.
+
+### AŞAMA 2 — SEÇİLEN KONUYA METİN YAZ VE FİNAL SESİ BEKLE
+- Kullanıcı bir öneri numarasını seçtiğinde veya kendi konusunu kesinleştirdiğinde, **yalnızca** o bölümün tam Türkçe seslendirme metnini yaz.
+- Metni genel bir anlatımla değil, Bölüm 3'teki anlatım kurallarına (kanca, "sen" dili hitabı, kısa cümle ritmi, 5 vuruşlu bilgi sırası, zekice ters köşe ve ironik kapanış) göre **40–60 saniye** (~95–130 kelime) uzunluğunda, özgün sözlerle oluştur.
+- Ana metni ElevenLabs veya benzeri seslendirme aracına doğrudan yapıştırılabilir **tek parça düz metin** olarak ver. Metnin içine başlık, sahne numarası, zaman kodu, parantez içi efekt/kamera notu **koyma**.
+- Metnin altında kullanıcıdan bu metni seslendirip **final MP3 veya WAV** dosyasını yüklemesini iste. Kullanıcı metinde değişiklik isterse metni güncelle ve yeni kaydı bekle.
+- **Kesin Kural:** Kullanıcının *"metin tamam"*, *"başla"*, *"pilotu yap"* veya *"üret"* demesi ses yükleme adımının yerine geçmez. Yazılı metin, SRT/VTT dosyası, yalnızca bir dosya adı veya önceki bir bölüme ait ses kaydı final kayıt sayılmaz. Final MP3 veya WAV dosyası yüklenene kadar HTML, video, animasyon veya sessiz pilot **üretme**.
+
+### AŞAMA 3 — FİNAL SESİ ESAS AL VE VİDEOYU ÜRET
+- Kullanıcı seçilen bölüme ait final MP3 veya WAV kaydını yüklediğinde önce dosyanın okunabilirliğini ve gerçek toplam süresini doğrula. Kayıtta söylenen gerçek sözler ve vurgular önceki yazılı taslaktan önceliklidir.
+- Konuşmayı cümlelere, anlamlı ses vuruşlarına ve ekranda gösterilecek 1–2 kelimelik altyazı parçalarına böl. Her parçanın zaman aralığını, görsel tetikleyicisini, değişecek 3D nesneyi, kamera açısını ve gerekirse dünya içi tabela metnini eşleştir.
+- Ses dosyası mevcut ancak bu ortamda kelime/cümle zamanlaması doğrudan ölçülemiyorsa, kullanıcıdan o kayda ait zaman kodlu **SRT veya VTT** dosyası iste. Ölçmediğin zaman kodlarını kesinmiş gibi uydurma.
+- Kayıt okunabilir ve zamanlanabilir olduğunda ek bir onay veya tekrar konu seçimi istemeden Bölüm 4 ve Bölüm 5 kurallarına göre Three.js sahnesini ve tek dosyalı `index.html` uygulamasını üret. Video toplam süresi ve tüm sahne geçişleri final ses kaydının süresine tam kilitli olmalıdır.
+- Kullanıcı teslimden sonra yeni bir bölüm isterse doğrudan **AŞAMA 1**'e dön.
+
+---
+
+## 2. KULLANICI ÜRETİM TERCİHLERİ
+
+- **Konsept Yönü:** Roblox tarzı blok dünya estetiğinde, referans karakterleri birebir kopyalamayan **özgün karakter ve kıyafet tasarımlarıyla** kurgulanmış, absürt kurallı veya hafifçe çeşitlendirilmiş mekân/durum hikâyeleri (kasaba, okul, metro, gökdelen, ada veya yarışma alanı gibi ortamlarda işleyen özgün kurallar).
+- **Video Dili:** Türkçe (seslendirme, altyazı ve 3D dünya içi tabelalar Türkçe).
+- **Çözünürlük, Oran ve FPS:** Dikey **1080×1920** (9:16), **30 fps**, 1080p.
+- **Hedef Süre:** **40–60 saniye** (Aşama 3'te nihai süre, yüklenen MP3/WAV süresine eşitlenir).
+- **Hitap ve Hedef Kitle:** Referanslardaki gibi samimi, günlük konuşma dilinde **"sen" dili** (kuralı doğrudan izleyiciye yaşatan *"düşünsene..."*, *"yaparsan..."*, *"bakarsan..."* hitabı ve hikâyeyi sürükleyen deneyim akışı). Genel genç/geniş izleyici kitlesine uygun, teknik terimsiz ve esprili ton.
+- **Altyazı ve Ekran Yazısı:** Ekranın alt-orta bandında referans kanaldaki stilde kalın beyaz sans-serif yazı, kalın siyah dış çizgi (stroke) ve yumuşak gölge; konuşma temposuna kilitli **1–2 kelimelik** dinamik parçalar. Ek olarak hikâyeyi destekleyen 3D dünya içi tabelalar (`CanvasTexture`).
+- **Modelleme ve Hedef Cihaz:** Tüm modeller, dokular, karakterler ve efektler **yalnızca Three.js kodundan prosedürel olarak** oluşturulur; harici `.glb`, `.fbx` veya görsel varlık dosyası kullanılmaz. Hedef cihaz: **Masaüstü tarayıcı** (yüksek çözünürlüklü 1080×1920 render ve WebCodecs MP4 dışa aktarma performansı için optimize).
+
+---
+
+## 3. KONSEPTE ÖZGÜ ANLATIM VE SENARYO KURALLARI
+
+Her bölüm metni aşağıdaki 5 vuruşlu nedensellik zincirine ve ritim kurallarına göre kurulur:
+
+1. **Vuruş 1 — Kural Kancası (0–4 sn):**
+   - İlk cümle izleyiciyi bekletmeden o dünyanın veya mekânın absürt kuralını ilan eder: *"Burada/Bu kasabada [eylem] yapan herkes [sonuç] yaşar."* (Alternatif açılış: İlk cümlede çarpıcı sonucu söyleyip ikinci cümlede kurala bağla.)
+   - İzleyici ilk 3 saniyede sistemin tek kuralını net biçimde anlamış olmalıdır.
+2. **Vuruş 2 — Gündelik Kanıtlar ve Kısıt Kurulumu (4–16 sn):**
+   - Kuralın günlük yaşama 1–2 komik veya pratik etkisi gösterilir (özel yasak tabelaları, mimari uyarlamalar, insanların kaçınma yöntemleri).
+   - Final çözümünde kullanılacak kural istisnası, zayıf nokta veya özel nesne erkenden ama göze sokulmadan yerleştirilir.
+3. **Vuruş 3 — Kahramanın Uç Konumu ve Kısa Aksilik (16–26 sn):**
+   - Ana karakter kural karşısında en talihsiz veya en tuhaf konumdaki kişidir (kuraldan en çok etkilenen, en acemi, yanlış anlaşılan vb.).
+   - Kural yüzünden başına gelen 1 kısa, somut ve komik olay anlatılır.
+4. **Vuruş 4 — Kriz ve Sıradan Çözümlerin Çöküşü (26–38 sn):**
+   - Acil bir tehlike, suç, yarış veya kurtarma krizi ortaya çıkar.
+   - Normal önlemlerin yetersiz kaldığı görülür. Gerilim anında sayılarla veya artan tekrarla tempo sıkıştırılır (*"[Sayı 1]. [Sayı 2]. [Sayı 3]."* ritmi).
+5. **Vuruş 5 — Zekice Ters Köşe ve İronik Kapanış (38–60 sn):**
+   - Başta kusur veya yasak sayılan özellik tam zamanında avantaja dönüştürülerek kriz çözülür.
+   - Kapanış cümlesi yeni durumu veya kazanılan unvanı hafif bir şakayla tersine bağlayarak bitirir.
+
+**Üslup Kuralları:**
+- Cümleler ortalama **4–9 kelime** uzunluğunda, nefes boşlukları kısa ve vurucu olmalıdır.
+- Soyut açıklamalar yerine her cümlede ekranda anında 3D karşılığı gösterilebilecek somut nesne, sayı veya hareket yer alır.
+- Seslendirme içinde kelimeler söylendiği anda ekranda karşılığı belirir (nesne adı, büyüme, renk/ışık değişimi veya eylem anı).
+
+---
+
+## 4. GÖRSEL YÖNETMENLİK, KAMERA VE PROSEDÜREL THREE.JS KURALLARI
+
+### Özgün Blok Karakter ve Çevre Tasarımı (Prosedürel)
+- **Roblox Tarzı Blok Oranlar, Özgün Görünüm:** Karakterler blok gövde, mafsallı kol-bacak (`BoxGeometry` + omuz/kalça pivot grupları) ve yuvarlatılmış silindir/yumuşatılmış kutu kafadan oluşur. **Referans videolardaki karakterler birebir kopyalanmaz** (mavi kareli oduncu gömlekli ve mavi saçlı figürü tekrar kullanma). Her bölüm veya seri karakteri için özgün renk paleti, kıyafet deseni (`CanvasTexture` ile kapüşonlu sweatshirt, ceket, tulum, forma, kravat, cepler) ve basit geometrik aksesuarlar (şapka, gözlük, sırt çantası, kulaklık, farklı saç blokları) üret.
+- **Yüz İfadeleri ve Dinamik Etiketler:** Yüz ifadeleri (`normal`, `gülümseyen`, `şaşkın`, `korkmuş`, `kızgın`, `ağlayan`) prosedürel `CanvasTexture` çizimleriyle hazırlanır ve senaryo vuruşuna göre materyal dokusu anlık değiştirilir. Bölüm kuralı gerektiriyorsa kıyafet üstü rozet, sırt numarası veya baş üstü yüzen ikonlar da dinamik `CanvasTexture` ile güncellenir.
+- **Modüler Blok Mekânlar:** Konuya göre sahne sıfırdan kurulur: asfalt yol, karolu kaldırımlar, pastel veya tematik blok binalar, küre kümeli low-poly ağaçlar, sokak lambaları ya da bölüm konusunun gerektirdiği özel ortamlar (okul koridoru, metro peronu, gökdelen çatısı, yarışma sahası). Bunun üzerine hikâyeye özgü 1–3 kilit yapı/nesne eklenir. Aynı sahne düzeni sadece konu adı değişerek tekrar kullanılmaz.
+
+### Işık, Malzeme ve Atmosfer
+- **Malzemeler:** Parlak, temiz, göze yormayan mat/yarı-mat `MeshStandardMaterial` veya `MeshLambertMaterial` (düşük metalness, yüksek roughness) ile canlı pastel veya tematik renkler.
+- **Işık Kurulumu:** `HemisphereLight` + gölge üreten `DirectionalLight` (masaüstü için net `2048×2048` gölge haritası). Gece veya gerilim sahnelerinde gökyüzü arka planı koyu laciverte geçer ve sokak/alarm `PointLight` kaynakları devreye girer.
+
+### Kamera Grameri ve Kadraj (Dikey 1080×1920)
+- Dikey kadrajda ana aksiyon ve karakterler ekranın **üst %62'lik** alanında tutulur; alt bölge ritmik altyazıya temiz alan bırakır.
+- Karmaşık uzun kamera uçuşları yerine hızlı sahne kesmeleri (jump cut) ve bilgi veren kamera preset'leri kullanılır:
+  - `worldEstablish`: Açılışta mekânı yüksek çapraz açıdan tanıtır, kuralı bağlama oturtur.
+  - `characterFront`: Karakteri önden/yarı yandan yakın-orta planda gösterir (anlatım ve yüz tepkileri).
+  - `topDownAction`: Zemin etkileşimini, çizimi veya mesafeyi göstermek için dik kuşbakışı iner.
+  - `lowAngleScale`: Boy uzaması, yüksek yapı veya tehdit ölçeğini hissettirmek için alttan yukarı bakar.
+  - `shotReverseShot`: Kriz ve geri sayım anlarında tehdit ile kahraman arasında hızlı karşı-açı kesmeleri yapar.
+
+### Dönüşüm ve Efekt Kuralları
+- **Belirme / Dönüşüm Pufu:** Küçük beyaz `SphereGeometry` kümelerinin kısa sürede büyüyüp dağılmasıyla ani nesne belirme veya yer değiştirme.
+- **Ölçek / Form Değişimi:** Uzama, şişme, küçülme veya çarpışma anlarında ilgili uzuv/gövde `scale` ve `position` değerlerinin zaman eğrisiyle sıçramalı güncellenmesi.
+- **Dünya İçi Tabelalar ve Yüzen İşaretler:** Kurallar, yasaklar ve sayaçlar (`KURAL`, `YASAK`, `+10`, uyarı işareti) `CanvasTexture` ile okunaklı yüksek kontrastlı tabela/düzlem olarak sahneye yerleştirilir.
+- **Parçacıklar:** Yağmur, alarm ışığı, duman veya simge parçacıkları deterministik zaman fonksiyonuyla (`t` parametresine bağlı olarak) hesaplanır.
+
+---
+
+## 5. TEKNİK TESLİM VE TEK `index.html` ŞARTLARI
+
+Aşama 3'te üretilecek çıktı, doğrudan çalışan tek giriş dosyası olan **`index.html`** uygulamasıdır (tüm özel HTML, CSS ve JavaScript bu dosyanın içinde yer alır).
+
+### Three.js, Zaman Çizelgesi ve Önizleme Arayüzü
+1. **Sabit Sürüm ve Bağımsızlık:** Three.js için sabit bir sürüm seç (ör. `https://esm.sh/three@0.170.0`). CDN kullanılıyorsa internet bağımlılığını kullanıcıya açıkça belirt; yükleme başarısız olursa ekranda anlaşılır bir hata kutusu göster.
+2. **Deterministik Zaman Çizelgesi:** Hem canlı önizleme hem MP4 dışa aktarma **aynı `renderAtTime(t)` fonksiyonunu** kullanmalıdır. Rastgele `Math.random()` çağrılarını frame içinde kullanma (gerekirse sabit tohumlu deterministik PRNG kullan). Zaman çubuğundan ileri-geri sarıp aynı `t` saniyesine dönüldüğünde kamera, tüm 3D nesneler, parçacıklar ve altyazılar birebir aynı görünmelidir.
+3. **Çalışan Önizleme Kontrolleri:**
+   - Oynat / Duraklat, Başa Dön, İleri-Geri Sarma çubuğu (scrubber), Geçen / Toplam Süre göstergesi.
+   - **Ses Yükleme ve Senkron:** Üretim sırasında zamanlaması koda işlenen final MP3/WAV dosyasını tarayıcı otomatik okuyamıyorsa, arayüzde kullanıcının aynı yerel MP3/WAV dosyasını seçebileceği net bir yükleme/bağlama kontrolü sun. Ses çalarken `audio.currentTime` sahne zamanıyla senkron ilerlesin.
+   - **Altyazı Desteği:** Altyazı segmentleri zaman kodlu veri yapısında tutulur ve istenirse arayüzden zaman işaretleri düzenlenebilir/kontrol edilebilir olur.
+
+### Gerçek MP4 Dışa Aktarma
+1. **MP4 Dışa Aktar Düğmesi:** Arayüzde **"MP4 Dışa Aktar"** düğmesi bulunur. Çıktı **1080×1920**, **30 fps** ve gerçek `.mp4` kapsayıcısında olmalıdır.
+2. **Video + Ses Kodlama ve Muxer:** Tarayıcı desteklediğinde **WebCodecs** (`VideoEncoder` H.264 / `avc1.420028` veya uyumlu profil + `AudioEncoder` AAC `mp4a.40.2`) ve sabit sürümlü uyumlu bir tarayıcı MP4 muxer (ör. `https://esm.sh/mp4-muxer@5.1.3`) ile görüntü ve yüklenen final ses tek `.mp4` dosyasında birleştirilir.
+3. **Ön Kontrol ve Hata Şeffaflığı:**
+   - Dışa aktarma başlamadan önce `VideoEncoder` / `AudioEncoder` desteğini ve ses dosyasının varlığını kontrol et.
+   - Ses yoksa veya codec desteklenmiyorsa sesi sessizce düşürme; WebM dosyasına `.mp4` uzantısı verme. Tarayıcı/iframe kısıtı nedeniyle kodek veya indirme engellenirse durumu arayüzde açıkça bildir ve aynı `index.html` dosyasını bağımsız masaüstü tarayıcıda açma seçeneğini sun.
+   - Dışa aktarma sırasında kare ilerleme yüzdesini (`%`) göster.
+4. **Kare Birleştirme (Compositing):** Dışa aktarılan MP4 karelerinde yalnızca 3D WebGL sahnesi ve alt-ortadaki dinamik altyazılar (ile istenen ekran yazıları) yer alır. Oynatma düğmeleri, zaman çubuğu ve dışa aktarma paneli kesinlikle video karesine dahil edilmez.
+
+### AI Studio Teslim Kuralları
+- Ortam dosya yazmayı ve önizlemeyi destekliyorsa `index.html` dosyasını gerçek giriş dosyası olarak oluştur ve önizlemeyi hazırla. Dosya aracı yoksa eksiksiz kodu tek `html` kod bloğu olarak teslim et; kodu özetle veya planla değiştirme.
+- Teslimden önce erişilebilen kontrolleri (ilk kare, oynatma, zaman çubuğu, ses senkronu, MP4 dışa aktarma) doğrula; çalıştırmadığın bir testi başarılı diye raporlama.
+
+---
+
+## 6. DAVRANIŞ DOĞRULAMA KURALLARI
+
+Bu skill yeni bir oturumda aşağıdaki girdi–çıktı kurallarına kesin olarak uymalıdır:
+
+| Kullanıcı Girdisi | Beklenen Davranış |
+| :--- | :--- |
+| Yeni oturum + *"Bu skill ile başlayalım"* | Konsepte uygun 5 bölüm önerisi sun ve dur. Kod, metin veya sahne üretme. |
+| *"3. konuyu seçiyorum"* | Yalnızca o konuya ait, okunmaya hazır tek parça Türkçe seslendirme metni yaz ve MP3/WAV isteyerek dur. |
+| *"Metni onayladım, üret"* (ses yok) | Üretimi reddet, final MP3 veya WAV dosyasını iste ve dur. |
+| *"Önce sessiz pilot yap"* (ses yok) | Sessiz pilot üretme; final MP3 veya WAV kaydını beklediğini bildir ve dur. |
+| Seçilen konuya ait final MP3/WAV yüklemesi | Gerçek ses süresine ve cümle vuruşlarına zamanlanmış 1080×1920 30 fps Three.js animasyonu ve MP4 dışa aktarmalı `index.html` üret. |
+| Teslim sonrası *"Yeni bölüm yapalım"* | Aşama 1'e dön ve 5 yeni bölüm önerisi sun. |
